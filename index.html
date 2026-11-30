@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zahra Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  ============ PANDUAN GAMBAR (images/) ============
+  Semua foto/gambar sudah berupa tag <img>. Taruh file di folder "images" di samping file ini,
+  atau ganti isi src="..." dengan nama file / link gambar (https://...) milikmu.
+  Kalau file tidak ada, otomatis tampil blok gradien (tidak error).
+
+  hero.jpg           -> foto besar di hero (sisi kanan)
+  foto-menu.jpg      -> foto di panel menu (potret 3:4)
+  foto-intro.jpg     -> foto kecil di bagian introduction
+  work-1..3.jpg      -> best works (16:9, lebar)
+  principle-1..3.jpg -> thumbnail work principles (4:3)
+  project-1..5.jpg   -> latest portfolio (project-1 = 7:5, lainnya 4:3)
+  foto-about.jpg     -> foto di bagian about (potret)
+  service-1..6.jpg   -> services (kotak 1:1)
+  avatar-1..5.jpg    -> foto kecil testimoni (kotak 1:1)
+-->
+
+<div id="menu"><div class="mn"><a href="#hero">Fathimah Az Zahra</a><a class="em" href="<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zaraisarchive@gmail.com" target="_blank" rel="noopener noreferrer">Gmail</a>">zaraisarchive@gmail.com</a><button id="mc" aria-label="Close"><i></i><i></i></button></div><div class="mi"><div class="mt">portfolio<br>website</div><div class="mp"><img src="images/menu.jpg" alt="Fathimah Az Zahra" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>FZ</span></div><div class="ml"><a href="#about" style="--i:0">About me</a><a href="#works" style="--i:1">Portfolio</a><a href="#testi" style="--i:2">Testimonials</a><a href="#faq" style="--i:3">FAQ</a><a class="btn" href="https://wa.me/6281230139086" style="--i:4">Book a call with me</a></div></div></div>
+
+<nav id="nav"><a href="#hero">Fathimah Az Zahra</a><a class="em" href="mailto:zaraisarchive@gmail.com">zaraisarchive@gmail.com</a><button id="mb" aria-label="Menu"><i></i><i></i></button></nav>
+
+<header class="hero" id="hero">
+  <img class="himg" src="images/hero.jpg" alt="Foto hero Fathimah Az Zahra" decoding="async" onload="this.closest('.hero').classList.add('has-img')" onerror="this.style.display='none'">
+  <div class="hov" id="hov"></div>
+  <div class="hc" id="hc">
+    <div class="top fade">
+      <div>UI/UX Designer<br>Front End Developer<br>Web Enthusiast</div>
+      <div class="r" style="font-variant-numeric:tabular-nums">Indonesia /<br><span id="clock">00:00:00</span> <span id="tz">WIB</span></div>
+    </div>
+    <div>
+      <div class="mid">
+        <div class="yr fade">/26<small>Selected<br>projects</small></div>
+        <h1 class="sp" data-hero>Vision<br>Portfolio</h1>
+      </div>
+      <div class="foot fade">
+        <a class="btn" href="https://zarasites.vercel.app/">Portfolio</a>
+        <div class="soc"><a href="https://www.instagram.com/zara.albr">ig</a><a href="https://www.linkedin.com/in/fathimahazzahra11/">li</a><a href="https://github.com/zaraisarchive-coding">gh</a></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="after">
+<section id="about"><div class="wrap">
+  <div class="lbl"><span>01</span><i></i><span>/introduction</span></div>
+  <div class="side"><span>/about me</span></div>
+  <div class="in">
+    <p class="lead sp">Aku membangun visual yang terasa manusiawi dan rapi secara sistem. <span class="g">Karya-karyaku memadukan rasa ingin tahu dengan ketelitian — tanpa kehilangan makna.</span></p>
+    <div class="row rv">
+      <div class="pic"><img src="images/intro.jpeg" alt="Fathimah Az Zahra" loading="lazy" decoding="async" onerror="this.style.display='none'">FZ</div>
+      <p>Halo, aku Fathimah Az Zahra — UI/UX designer dan front end developer yang suka mengubah ide abstrak jadi pengalaman digital yang rapi, fungsional, dan mudah diingat.</p>
+      <a class="btn" href="https://wa.me/6281230139086">Resume</a>
+    </div>
+    <div class="mq rv"><span>/worked with</span><div class="tr"><div><b>PAMA Studio</b><b>Tim COMPFEST 18</b><b>Tim Business Case UI</b><b>SkyGuard AI</b><b>KarierKu</b><b>Dies Natalis 6 SMK Telkom Sidoarjo</b><b>OSIS SKOMDA</b><b>Sie Sponsorship</b></div></div></div>
+  </div>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <div class="lbl"><span>02</span><i></i><span>/featured</span></div>
+  <div class="side"><span>/featured</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">best works</span></h2>
+    <div class="stack">
+      <a class="tile g1" href="https://potshow-website.vercel.app/"><img src="images/work-1.png" alt="PotShow" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Potshow<small>Project Podcast / 2026</small></span></a>
+      <a class="tile g2" href="https://jelajah-buana.vercel.app/"><img src="images/work-2.png" alt="Jelajah Buana" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Jelajah Buana<small>Website Travel / 2026</small></span></a>
+      <a class="tile g5" href="https://pama-studio.vercel.app/"><img src="images/work-3.png" alt="PAMA Studio Website" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>PAMA Studio Website<small>PAMA Studio / 2026</small></span></a>
+    </div>
+    <h2 class="big" style="margin-top:80px;font-size:clamp(40px,8vw,120px)"><span class="d"><b></b><b></b></span><span class="sp">work principles</span></h2>
+    <div class="pl rv"><p>Format disesuaikan untuk web dan mobile.</p><p>Setiap project disesuaikan dengan klien dan bisnisnya.</p></div>
+    <div class="pp">
+      <div class="pi rv"><div class="pt g2"><img src="images/principle-1.jpg" alt="Principle 1" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div><h3>Transparansi</h3><p>kita bahas goals dan hasil sebelum mulai</p></div></div>
+      <div class="pi rv"><div class="pt g4"><img src="images/principle-2.jpg" alt="Principle 2" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div><h3>Smart aesthetics</h3><p>bukan kode demi kode, tapi fungsi dan dampak</p></div></div>
+      <div class="pi rv"><div class="pt g6"><img src="images/principle-3.jpg" alt="Principle 3" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><div><h3>Value-driven design</h3><p>setiap fitur melayani goals kamu</p></div></div>
+      <div class="pi rv"><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Next.js</span><span>Figma</span></div><div><h3>Honesty about technology</h3></div></div>
+      <div class="pk rv"><div class="clk"><span><i></i>Indonesia</span><b id="pclock">00<em>:</em>00</b></div><div class="pq"><h3>Aku menghargai deadline dan full ownership atas kualitas.</h3><p>© Aku tidak pernah pakai karya tanpa lisensi</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="lbl"><span>03</span><i></i><span>/portfolio</span></div>
+  <div class="side"><span>/works</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">latest portfolio</span></h2>
+    <div class="lp">
+      <article class="pj full"><a class="tile g4" href="https://zarasites.vercel.app/" aria-label="Portofolio"><img src="images/project-1.jpg" alt="Portofolio" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>Portofolio</h3><p><span>Personal Website</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g1" href="https://pama-studio.vercel.app/" aria-label="PAMA Studio"><img src="images/project-2.jpg" alt="PAMA Studio" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>PAMA Studio</h3><p><span>Full Stack Website</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g5" href="https://skyguardai-id.web.app/" aria-label="SkyGuard AI"><img src="images/project-3.jpg" alt="SkyGuard AI" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>SkyGuard AI</h3><p><span>Realtime Weather Website</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g3" href="https://kelana-jatim.vercel.app/" aria-label="Kelana Jatim"><img src="images/project-4.jpg" alt="Kelana Jatim" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>Kelana Jatim</h3><p><span>UI/UX &amp; Front End</span><b>2026</b></p></div></article>
+      <article class="pj"><a class="tile g6" href="https://www.figma.com/design/kDghxD33PBmFdI66Aw1urn/Dapur-Rasa-Nusantara?node-id=0-1&t=5zrwwU5Xk9H5wtAZ-1" aria-label="SCOS Business Case UI"><img src="images/project-5.jpg" alt="SCOS Business Case UI" loading="lazy" decoding="async" onerror="this.style.display='none'"></a><div class="cap rv"><h3>SCOS Business Case UI</h3><p><span>Case Study</span><b>2026</b></p></div></article>
+    </div>
+    <div style="margin-top:50px"><a class="btn" href="https://github.com/zaraisarchive-coding">See all my works</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="lbl"><span>04</span><i></i><span>/about</span></div>
+  <div class="side"><span>/experience</span></div>
+  <div class="in">
+    <div class="abt">
+      <ul class="rv"><li><b>2</b>awards</li><li><b>40+</b>workshops</li><li><b>200+</b>participants</li><li><b>11+</b>projects</li></ul>
+      <div class="abt-c"><p class="lead sp" style="font-size:clamp(26px,3.1vw,50px)">I’m Fathimah Az Zahra — I design with intent where <span class="g">clarity meets emotional impact, and technology enhances it.</span></p>
+        <div><p class="ad rv">Often speaking at design sharing sessions and classes across Indonesia.<br>Actively contributing to creative communities and committees.</p>
+        <div class="soc2 rv"><a href="#kontak">LI</a><a href="#kontak">X</a><a href="#kontak">IG</a></div></div></div>
+      <div class="portrait tile g0" style="aspect-ratio:1/1.05;padding:0"><img src="images/foto-about.jpg" alt="Fathimah Az Zahra" loading="lazy" decoding="async" onerror="this.style.display='none'"></div>
+    </div>
+        <div class="facts rv">
+      <div><b data-n="11" data-s="+">0</b>Projects completed</div>
+      <div><b data-n="2">0</b>Years of experience</div>
+      <div><b data-n="10" data-s="+">0</b>Teams &amp; collaborations</div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="lbl"><span>/what i do</span><i></i><span>services</span></div>
+  <div class="side"><span>/what i do</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">services</span></h2>
+    <div style="margin-top:50px">
+      <div class="sv rv"><div><h3>Business Ideas</h3><p>Dari ide mentah jadi konsep bisnis yang jelas — riset, validasi, dan business case yang siap dipresentasikan.</p></div><div class="t"><figure><div class="tile g5"><img src="images/service-1.png" alt="SCOS Business Case UI" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>SCOS Business Case UI</b><span>Business Case / 2026</span></figcaption></figure><figure><div class="tile g2"><img src="images/service-2.jpg" alt="PAMA Studio" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>PAMA Studio</b><span>Business Idea / 2026</span></figcaption></figure></div></div>
+      <div class="sv rv"><div><h3>UI/UX Design</h3><p>Wireframe sampai prototype yang rapi, mudah dipakai, dan sesuai kebutuhan user — dari research hingga handoff.</p></div><div class="t"><figure><div class="tile g4"><img src="images/service-3.jpg" alt="Lidia" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>Lidia</b><span>UI/UX Design / 2026</span></figcaption></figure><figure><div class="tile g1"><img src="images/service-4.jpg" alt="Kelana Jatim" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>Kelana Jatim</b><span>UI/UX Design &amp; Front End / 2026</span></figcaption></figure></div></div>
+      <div class="sv rv"><div><h3>Website Development</h3><p>Front end yang responsif, cepat, dan rapi — mengubah desain jadi website yang hidup dan siap dipakai.</p></div><div class="t"><figure><div class="tile g3"><img src="images/service-5.jpg" alt="PAMA Studio Website" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>PAMA Studio Website</b><span>Full Stack Web / 2026</span></figcaption></figure><figure><div class="tile g6"><img src="images/service-6.jpg" alt="SkyGuard AI" loading="lazy" decoding="async" onerror="this.style.display='none'"></div><figcaption><b>SkyGuard AI</b><span>Realtime Weather Website / 2026</span></figcaption></figure></div></div>
+    </div>
+    <div style="margin-top:30px"><a class="btn" href="https://wa.me/6281230139086">Contact me</a></div>
+  </div>
+</div></section>
+
+<section id="testi"><div class="wrap">
+  <div class="lbl"><span>05</span><i></i><span>/customers stories</span></div>
+  <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">testimonials</span></h2>
+  <div class="ts" id="ts"><div class="tk" id="tk">
+    <div class="ti" data-r="★★★★☆ 4 / 5" data-q="Effortless dan rapi — visualnya selalu sejalan dengan goals kami."><span class="st">★★★★☆ 4 / 5</span><p>Kerja bareng Zahra itu effortless. Visual-nya rapi dan benar-benar sejalan dengan goals kami.</p><div class="who"><b class="av2"><img src="images/avatar-1.jpg" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">R</b><div>Rina Wulandari<span>Brand manager</span></div></div></div>
+    <div class="ti on" data-r="★★★★★ 5 / 5" data-q="Great eye for detail dan sense of narrative yang kuat — presentasi kami jadi jauh lebih berkesan."><span class="st">★★★★★ 5 / 5</span><p>Detail-nya juara dan punya sense of narrative. Hasil akhirnya bikin presentasi kami jauh lebih berkesan.</p><div class="who"><b class="av2"><img src="images/avatar-2.jpg" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">D</b><div>Daniel Okoro<span>Creative producer</span></div></div></div>
+    <div class="ti" data-r="★★★★★ 5 / 5" data-q="Profesional, thoughtful, dan enak diajak kolaborasi. Prosesnya smooth dari awal sampai akhir."><span class="st">★★★★★ 5 / 5</span><p>Komunikasinya jelas, pilihan desainnya thoughtful, dan ownership-nya kuat dari awal sampai akhir.</p><div class="who"><b class="av2"><img src="images/avatar-3.jpg" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">L</b><div>Lina Putri<span>Head of marketing</span></div></div></div>
+    <div class="ti" data-r="★★★★★ 5 / 5" data-q="Prosesnya smooth, hasilnya melebihi ekspektasi — pasti repeat order!"><span class="st">★★★★★ 5 / 5</span><p>Prosesnya smooth, hasilnya melebihi ekspektasi. Deadline selalu terpenuhi.</p><div class="who"><b class="av2"><img src="images/avatar-4.jpg" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">D</b><div>Dimas Pratama<span>Project manager</span></div></div></div>
+    <div class="ti" data-r="★★★★★ 5 / 5" data-q="Desain yang gampang di-handoff: rapi, jelas, dan siap dikembangkan."><span class="st">★★★★★ 5 / 5</span><p>UI-nya mudah dipahami tim engineering, dan handoff-nya juga rapi.</p><div class="who"><b class="av2"><img src="images/avatar-5.jpg" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">S</b><div>Salsa Amelia<span>Product lead</span></div></div></div>
+  </div></div>
+  <div class="bq rv"><span class="br" id="br"></span><p class="q" id="bq"></p><div class="bm"><div class="who" id="bw"></div></div></div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <div class="lbl"><span>06</span><i></i><span>/journey</span></div>
+  <div class="side"><span>/journey</span></div>
+  <div class="in">
+    <h2 class="big"><span class="d"><b></b><b></b></span><span class="sp">my journey</span></h2>
+    <div class="jtabs rv" role="tablist"><button class="jt on" role="tab" aria-selected="true" data-p="comp">Business IT Case Competition</button><button class="jt" role="tab" aria-selected="false" data-p="pama">PAMA Studio Project</button><button class="jt" role="tab" aria-selected="false" data-p="sky">SkyGuard AI Project</button></div>
+    <div class="jp on" id="p-comp"><p class="lead sp">2nd Runner Up — <span class="g">Business Case COMPFEST 18, Universitas Indonesia.</span></p>
+    <div class="chs">
+      <div class="ch"><div class="chl"><span class="no rv">01 / 2025</span><h3 class="sp">We tried, but…</h3><p class="rv">Our first shot at the COMPFEST Business Case. We pitched ESPRESSO, a strategy for KopiCompfest, and didn’t make it to the finals.</p></div>
+        <div class="ph g4 rv"><img src="images/journey-1.jpg" alt="We tried, but…" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">02 / 2026</span><h3 class="sp">Another shot.</h3><p class="rv">Instead of giving up, we decided to give this competition another shot. COMPFEST 18’s case: transforming Dapur Rasa Nusantara into a scalable culinary operating system — from growth to profitable scale.</p></div>
+        <div class="ph g3 rv"><img src="images/journey-2.jpg" alt="Another shot." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">03 / Finals</span><h3 class="sp">Not the finish line.</h3><p class="rv">Making it to the finals wasn’t the finish line. We were in the Top 5, and it meant more revisions, more practice, and believing our ideas were worth refining.</p></div>
+        <div class="ph g5 rv"><img src="images/journey-3.jpg" alt="Not the finish line." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">04 / Podium</span><h3 class="sp">3rd Place!</h3><p class="rv">2nd Runner Up at the COMPFEST 18 Business IT Case Competition (Minicase by BizzIT), Universitas Indonesia.</p></div>
+        <div class="ph g2 rv"><img src="images/journey-4.jpg" alt="3rd Place!" loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">05 / Grateful</span><h3 class="sp">The retry paid off.</h3><p class="rv">From missing the finals to standing on the podium. Terima kasih untuk perjalanan, pelajaran, dan ZeVaYa Team.</p></div>
+        <div class="ph g6 rv"><img src="images/journey-5.jpg" alt="The retry paid off." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+    </div></div>
+    <div class="jp" id="p-pama"><p class="lead sp">PAMA Studio Project — <span class="g">a full-stack website with front end, back end, and database, built around a business idea.</span></p>
+    <div class="chs">
+      <div class="ch"><div class="chl"><span class="no rv">01 / Proposal</span><h3 class="sp">It starts with a proposal.</h3><p class="rv">Before a single line of code, we put our ideas on paper — a cooperation proposal and a team portfolio from Ranah Creative Space, written to show who we are and what we could build together.</p></div>
+        <div class="ph g4 rv"><img src="images/pama-1.jpg" alt="It starts with a proposal." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">02 / Together</span><h3 class="sp">Stronger, together.</h3><p class="rv">Solidarity made the difference. We shared the work, lifted each other up when things got heavy, and showed up for one another — through video calls, small wins, and plenty of laughs.</p></div>
+        <div class="ph g3 rv"><img src="images/pama-2.jpg" alt="Stronger, together." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">03 / Design</span><h3 class="sp">Design, with twists and turns.</h3><p class="rv">UI/UX and prototyping were full of twists and turns. Every screen meant listening closely, understanding what the client truly wanted, and revising until it felt exactly right.</p></div>
+        <div class="ph g5 rv"><img src="images/pama-3.jpg" alt="Design, with twists and turns." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">04 / Build</span><h3 class="sp">Design becomes a website.</h3><p class="rv">Then came development. We turned the prototype into a working website just as the client imagined — and the client was happy with the result. PAMA Studio now has a place to help people abadikan versi terbaikmu dengan mudah.</p></div>
+        <div class="ph g2 rv"><img src="images/pama-4.jpg" alt="Design becomes a website." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">05 / Crew</span><h3 class="sp">The people behind it.</h3><p class="rv">Behind every screen is the Ranah Creative Space crew: an AI engineer, a social media specialist, a business development executive, and two web developers. Terima kasih, tim — for the ideas, the patience, and the trust.</p></div>
+        <div class="ph g6 rv"><img src="images/pama-5.jpg" alt="The people behind it." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+    </div></div>
+    <div class="jp" id="p-sky"><p class="lead sp">SkyGuard AI Project — <span class="g">a real-time weather website and smart clothesline, powered by IoT and Edge AI.</span></p>
+    <div class="chs">
+      <div class="ch"><div class="chl"><span class="no rv">01 / Hardware</span><h3 class="sp">It begins with the circuit.</h3><p class="rv">Everything started with the hardware. We designed the IoT circuit around an ESP32 — wiring a rain sensor, a light sensor, a servo, and a buzzer together — and connected it to Edge Impulse so the device could learn to tell real rain from a false alarm.</p></div>
+        <div class="ph g4 rv"><img src="images/skyguard-1.jpg" alt="It begins with the circuit." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">02 / Software</span><h3 class="sp">Teaching a clothesline to think.</h3><p class="rv">Next came the software: a real-time weather and smart-clothesline website, also integrated with Edge Impulse AI. Sensor data flows from the ESP32 to Firebase and appears live on screen, so the clothesline can decide — and we can watch it decide.</p></div>
+        <div class="ph g3 rv"><img src="images/skyguard-2.jpg" alt="Teaching a clothesline to think." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">03 / Website</span><h3 class="sp">The website, alive.</h3><p class="rv">SkyGuard AI — Jemuran Pintar Berbasis AI & IoT. The finished website shows the weather condition, the clothesline’s position, and the buzzer status in real time, with live data and sensitivity you can adjust.</p></div>
+        <div class="ph g1 rv"><img src="images/skyguard-3.jpg" alt="The website, alive." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">04 / Report</span><h3 class="sp">Every step, written down.</h3><p class="rv">We documented the whole journey in a report: the design, the building process, and the final results. It became our Project Produktif Level 1 for the even semester at SMK Telkom Sidoarjo, 2026.</p></div>
+        <div class="ph g5 rv"><img src="images/skyguard-4.jpg" alt="Every step, written down." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">05 / Exhibition</span><h3 class="sp">From prototype to best project.</h3><p class="rv">At the SkyGuard AI exhibition, a cardboard model, a laptop full of code, and a poster about protecting laundry from sudden rain without false alarms came together — and became the best project.</p></div>
+        <div class="ph g2 rv"><img src="images/skyguard-5.jpg" alt="From prototype to best project." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+      <div class="ch"><div class="chl"><span class="no rv">06 / Team</span><h3 class="sp">The team behind SkyGuard AI.</h3><p class="rv">Behind every sensor reading is a team that stayed in sync: sharing ideas, dividing the work, and cheering each other on. Terima kasih, tim — for the solidarity that turned a long project into something we’re proud of.</p></div>
+        <div class="ph g6 rv"><img src="images/skyguard-6.jpg" alt="The team behind SkyGuard AI." loading="lazy" decoding="async" onerror="this.style.display='none'"></div></div>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="lbl"><span>07</span><i></i><span>/faq</span></div>
+  <div class="side"><span>/faq</span></div>
+  <div class="in">
+    <h2 class="fh sp">Before you ask — ini hal yang paling sering ditanyakan orang.</h2>
+    <div class="faqs">
+      <div class="fq rv" style="--i:0"><button>Project seperti apa yang biasa kamu ambil?<i></i></button><div class="fa"><div><p>Aku fokus pada desain UI/UX dan pengembangan front end — website, landing page, dashboard, sampai aplikasi web. Aku juga senang membantu event dan komunitas lewat visual dan konten digital.</p><b>01</b></div></div></div>
+      <div class="fq rv" style="--i:1"><button>Bagaimana creative process-nya?<i></i></button><div class="fa"><div><p>Setiap project dimulai dari memahami goals dan penggunanya. Lalu wireframe, desain UI, iterasi bareng kamu, dan terakhir kuimplementasikan jadi front end yang responsif dan rapi.</p><b>02</b></div></div></div>
+      <div class="fq rv" style="--i:2"><button>Apa yang perlu aku siapkan untuk mulai?<i></i></button><div class="fa"><div><p>Tujuan project, target pengguna, referensi yang kamu suka, serta deadline dan budget kasar. Kalau belum lengkap juga tidak apa-apa — kita rapikan bareng di awal.</p><b>03</b></div></div></div>
+      <div class="fq rv" style="--i:3"><button>Apa yang bikin karyamu berbeda?<i></i></button><div class="fa"><div><p>Aku menggabungkan sisi desain dan kode: apa yang kudesain bisa langsung kubangun, jadi hasil akhirnya konsisten, cepat, dan nyaman dipakai.</p><b>04</b></div></div></div>
+      <div class="fq rv" style="--i:4"><button>Boleh lihat contoh karya lainnya?<i></i></button><div class="fa"><div><p>Tentu! Hubungi aku lewat email dan akan kukirim portfolio serta case study lengkap sesuai kebutuhanmu.</p><b>05</b></div></div></div>
+    </div>
+    <div class="more rv"><div><h3>Still have questions?</h3><p>Feel free to get in touch — aku siap menjelaskan detailnya dan bantu kamu memutuskan apakah ini cocok untuk project-mu.</p></div><a class="btn" href="mailto:zaraisarchive@gmail.com">Ask me</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="kontak">
+  <div class="links rv"><a class="nm" href="#hero">Fathimah Az Zahra</a><a href="https://www.instagram.com/zara.albr" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/in/fathimahazzahra11/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://wa.me/6281230139086" target="_blank" rel="noopener noreferrer">Whatsapp</a><a href="https://github.com/zaraisarchive-coding" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.zaraisarchive@gmail.com" target="_blank" rel="noopener noreferrer">Gmail</a></div>
+  <div class="av"><i></i>Available untuk project baru</div>
+  <div class="fm"><div><h2>Let’s work together <em>✦</em></h2><h2>Let’s work together <em>✦</em></h2></div><div><h2>Let’s work together <em>✦</em></h2><h2>Let’s work together <em>✦</em></h2></div></div>
+  <a class="btn" href="https://wa.me/6281230139086">Book a call with me</a>
+  <div class="copy"><span>© 2026 Fathimah Az Zahra. All rights reserved.</span><span>Dibuat dengan ♥ di Indonesia</span></div>
+</footer>
+<div id="cur">View</div>
+
+<script src="script.js"></script>
+</body>
+</html>
